@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MarketPro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="logo">Market<span>Pro</span></div>
+    <ul>
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ACCUEIL -->
+  <section id="accueil" class="hero">
+    <h1>Boostez votre présence en ligne</h1>
+    <p>Des stratégies marketing sur mesure pour faire grandir votre business.</p>
+    <a href="#contact" class="btn">Nous contacter</a>
+  </section>
+
+  <!-- SERVICES / PUB -->
+  <section id="services">
+    <h2>Nos Services</h2>
+    <div class="cards">
+
+      <div class="card">
+        <div class="icon">📱</div>
+        <h3>Réseaux Sociaux</h3>
+        <p>Gestion de vos pages Facebook, Instagram, TikTok et LinkedIn pour engager votre audience.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🔍</div>
+        <h3>SEO / Référencement</h3>
+        <p>Optimisez votre site pour apparaître en tête des résultats Google.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">✉️</div>
+        <h3>Email Marketing</h3>
+        <p>Campagnes d'emails ciblées pour fidéliser vos clients et générer des ventes.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>Publicité Payante</h3>
+        <p>Campagnes Google Ads & Meta Ads avec un retour sur investissement optimisé.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🎥</div>
+        <h3>Marketing de Contenu</h3>
+        <p>Création de contenu (vidéos, articles, infographies) qui attire et convertit.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🤝</div>
+        <h3>Influence & Partenariats</h3>
+        <p>Collaboration avec des influenceurs pour augmenter votre notoriété rapidement.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section id="apropos">
+    <div class="apropos-content">
+      <div class="apropos-text">
+        <h2>À propos de nous</h2>
+        <p>
+          <strong>MarketPro</strong> est une agence de marketing digital fondée en 2018.
+          Notre mission : aider les entreprises, grandes et petites, à se développer
+          grâce à des stratégies digitales efficaces et mesurables.
+        </p>
+        <p>
+          Nous combinons créativité, data et technologie pour concevoir des campagnes
+          qui produisent de vrais résultats. Notre équipe de 15 experts est passionnée
+          par l'innovation et la croissance de nos clients.
+        </p>
+        <div class="stats">
+          <div><strong>250+</strong><span>Clients</span></div>
+          <div><strong>7 ans</strong><span>Expérience</span></div>
+          <div><strong>98%</strong><span>Satisfaction</span></div>
+        </div>
+      </div>
+      <div class="apropos-img">🚀</div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contactez-nous</h2>
+    <form id="contactForm">
+      <div class="form-row">
+        <input type="text" id="prenom" placeholder="Prénom" required />
+        <input type="text" id="nom" placeholder="Nom" required />
+      </div>
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="tel" id="tel" placeholder="Numéro de téléphone" />
+      <input type="text" id="adresse" placeholder="Adresse" />
+      <textarea id="message" rows="4" placeholder="Votre message..."></textarea>
+      <button type="submit" class="btn">Envoyer</button>
+    </form>
+    <div id="successMsg" class="hidden">✅ Message envoyé avec succès !</div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 MarketPro — Tous droits réservés</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

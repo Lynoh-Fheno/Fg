@@ -1,0 +1,253 @@
+/* ===== RESET & BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bleu:    #1a73e8;
+  --bleu-f:  #0d47a1;
+  --noir:    #111;
+  --gris:    #f5f7fa;
+  --blanc:   #ffffff;
+  --texte:   #444;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: var(--texte);
+  scroll-behavior: smooth;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background: var(--blanc);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--noir);
+}
+
+.logo span { color: var(--bleu); }
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--texte);
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+nav a:hover { color: var(--bleu); }
+
+/* ===== HERO ===== */
+.hero {
+  background: linear-gradient(135deg, var(--bleu-f), var(--bleu));
+  color: var(--blanc);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  margin-bottom: 32px;
+  opacity: 0.9;
+}
+
+/* ===== BOUTON ===== */
+.btn {
+  display: inline-block;
+  background: var(--blanc);
+  color: var(--bleu);
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.btn:hover {
+  background: var(--gris);
+  transform: translateY(-2px);
+}
+
+/* ===== SERVICES ===== */
+#services {
+  padding: 72px 40px;
+  background: var(--gris);
+  text-align: center;
+}
+
+#services h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: var(--noir);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  background: var(--blanc);
+  border-radius: 14px;
+  padding: 32px 24px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.card .icon { font-size: 2.4rem; margin-bottom: 14px; }
+.card h3    { margin-bottom: 10px; color: var(--noir); }
+.card p     { font-size: 0.92rem; line-height: 1.6; }
+
+/* ===== À PROPOS ===== */
+#apropos {
+  padding: 72px 40px;
+  background: var(--blanc);
+}
+
+.apropos-content {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.apropos-text h2 {
+  font-size: 2rem;
+  color: var(--noir);
+  margin-bottom: 16px;
+}
+
+.apropos-text p { margin-bottom: 14px; line-height: 1.7; }
+
+.stats {
+  display: flex;
+  gap: 32px;
+  margin-top: 24px;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stats strong { font-size: 1.8rem; color: var(--bleu); }
+.stats span   { font-size: 0.85rem; color: #888; }
+
+.apropos-img {
+  font-size: 7rem;
+  flex-shrink: 0;
+}
+
+/* ===== CONTACT ===== */
+#contact {
+  padding: 72px 40px;
+  background: var(--gris);
+  text-align: center;
+}
+
+#contact h2 {
+  font-size: 2rem;
+  color: var(--noir);
+  margin-bottom: 36px;
+}
+
+#contactForm {
+  max-width: 560px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--bleu);
+}
+
+#contactForm .btn {
+  background: var(--bleu);
+  color: var(--blanc);
+  align-self: center;
+  padding: 13px 40px;
+}
+
+#contactForm .btn:hover { background: var(--bleu-f); }
+
+.hidden { display: none; }
+
+#successMsg {
+  margin-top: 20px;
+  color: #2e7d32;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: var(--noir);
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.88rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 640px) {
+  nav ul        { gap: 14px; }
+  .hero h1      { font-size: 1.9rem; }
+  .form-row     { flex-direction: column; }
+  .apropos-content { flex-direction: column; text-align: center; }
+  .stats        { justify-content: center; }
+}
